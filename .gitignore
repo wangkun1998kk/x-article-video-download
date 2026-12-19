@@ -1,0 +1,13 @@
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/
+x-downloads/
+*cookie*.txt
+*cookie*.json
+.env
+.env.*
+*.mp4
+*.part
+*.ytdl

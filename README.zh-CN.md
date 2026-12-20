@@ -5,6 +5,8 @@
 一个可独立运行的 CLI，也可以安装为 Agent Skill。它用 Chrome/Chromium
 观察 X 文章或推文加载的视频，把你有权下载的视频保存为 MP4。
 
+想了解浏览器如何发现视频地址、各组件如何配合？见[实现原理与流程图](docs/how-it-works.zh-CN.md)。
+
 ## 安装依赖
 
 先安装 [Node.js 22+](https://nodejs.org/en/download)，再在项目目录运行

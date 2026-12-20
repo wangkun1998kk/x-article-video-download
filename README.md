@@ -6,6 +6,8 @@ An Agent Skill and standalone CLI for saving authorized videos from X articles
 and posts as MP4. Runs on macOS, Windows, and Linux with a supported
 Chrome/Chromium build. No npm packages or automatic installations.
 
+See [how it works (Chinese)](docs/how-it-works.zh-CN.md) for a workflow diagram and component breakdown.
+
 ## Setup
 
 1. Install [Node.js 22+](https://nodejs.org/en/download).
